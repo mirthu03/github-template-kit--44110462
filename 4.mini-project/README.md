@@ -3,7 +3,7 @@
 An AI-powered vocabulary learning application built using **Python, Streamlit, Groq API, and Pandas**. The application transforms a simple vocabulary word list into interactive flashcards, contextual example sentences, synonyms, antonyms, and revision quizzes.
 
 Designed to help students preparing for aptitude examinations, placement tests, and verbal ability assessments improve their English vocabulary effectively.
-
+https://motnova-nexus.streamlit.app/
 ---
 
 ## 🎯 Project Objective
