@@ -4,7 +4,7 @@ An AI-powered vocabulary learning application built using **Python, Streamlit, G
 
 Designed to help students preparing for aptitude examinations, placement tests, and verbal ability assessments improve their English vocabulary effectively.
 
-https://motnova-nexus.streamlit.app/
+https://motnovanexus462.streamlit.app/
 ---
 
 ## 🎯 Project Objective
