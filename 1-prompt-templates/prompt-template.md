@@ -60,6 +60,7 @@ I added a clear role, specific learning objectives, student background, instruct
 
 **Improved**
 
+After using the improved prompt, the AI generated more detailed and accurate answers. The explanation was well-structured with clear headings, comparison tables and real-world examples. It was easier to understand and more useful for exam preparation compared to the response generated using the weak prompt.
 ## Honest conclusion
 
 I understood that giving a simple instruction does not always produce the expected answer. A detailed prompt helps AI understand what I actually need. The improved prompt generated more organized, relevant and beginner-friendly explanations. I learned that proper prompting can improve the quality of AI-generated educational content.
