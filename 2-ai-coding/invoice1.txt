@@ -1,0 +1,14 @@
+Subject: Invoice #INV1001 - Web Development
+
+Dear John Smith,
+
+Thank you for choosing TechNova Solutions.
+
+Invoice Number: INV1001
+Billing Description: Website Development
+Customer Name: John Smith
+Company Name: ABC Technologies
+Invoice Amount: Rs. 25,000
+Payment Status: Paid
+
+Thank you for your business.

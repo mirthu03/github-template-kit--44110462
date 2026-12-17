@@ -1,0 +1,15 @@
+Subject: Invoice #INV1004 - Hardware Purchase
+
+Dear Sneha Reddy,
+
+Please find the billing details below.
+
+Invoice Number: INV1004
+Billing Description: Laptop and Accessories
+Customer Name: Sneha Reddy
+Company Name: NextGen Systems
+Invoice Amount: Rs. 65,000
+Payment Status: Unpaid
+
+Regards,
+SmartTech Computers

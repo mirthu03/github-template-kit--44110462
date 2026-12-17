@@ -1,0 +1,15 @@
+Subject: Invoice #INV1005 - Training Services
+
+Dear Arjun Kumar,
+
+Thank you for attending our training program.
+
+Invoice Number: INV1005
+Billing Description: Python Training Program
+Customer Name: Arjun Kumar
+Company Name: LearnPro Academy
+Invoice Amount: Rs. 8,500
+Payment Status: Paid
+
+Regards,
+SkillUp Solutions
